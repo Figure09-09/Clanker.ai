@@ -1,0 +1,68 @@
+/* Algemeen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1e1e2e;
+    color: #ffffff;
+    text-align: center;
+}
+
+header {
+    padding: 30px 10px;
+    background-color: #2a2a40;
+}
+
+h1 {
+    margin: 0;
+}
+
+a {
+    color: #8ab4ff;
+}
+
+main {
+    padding: 30px 10px;
+}
+
+footer {
+    padding: 15px;
+    color: #999999;
+}
+
+/* Game-overzicht op de homepagina */
+.games {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.game-kaart {
+    width: 220px;
+    padding: 20px;
+    background-color: #2a2a40;
+    border-radius: 10px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.game-kaart:hover {
+    background-color: #3a3a5a;
+}
+
+/* Game-pagina's */
+.terug {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+}
