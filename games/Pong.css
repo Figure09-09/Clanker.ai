@@ -1,0 +1,51 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 45%, #17233a 0, #090d18 55%, #05070c 100%);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  user-select: none;
+}
+.game-wrap { width: min(92vw, 960px); }
+.mode-select {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.mode-select button {
+  padding: 10px 18px;
+  border: 1px solid rgba(220, 236, 255, .35);
+  border-radius: 6px;
+  background: #17233a;
+  color: #dceaff;
+  font-size: 14px;
+  cursor: pointer;
+}
+.mode-select button[aria-pressed="true"] {
+  border-color: #a8cbff;
+  background: #294368;
+  color: #fff;
+}
+canvas {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  border: 2px solid rgba(220, 236, 255, .55);
+  border-radius: 8px;
+  background: #080b12;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .55), inset 0 0 30px rgba(100, 160, 255, .04);
+}
+.hint {
+  margin-top: 10px;
+  text-align: center;
+  color: #9ba8bf;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
